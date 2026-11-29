@@ -11,6 +11,9 @@
 - BioCraft 3 Hat (Golden)
   - *by DeRednax*
   - `/give @s minecraft:carved_pumpkin[minecraft:item_model="bc3:biocraft3_hat_golden",minecraft:item_name="BioCraft 3 Hat (Golden)"]`
+- Spruce inter block pillar
+  - *by DeRednax*
+  - `/give @s minecraft:carved_pumpkin[minecraft:item_model="bc3:spruce_inter_block_pillar",minecraft:item_name="Spruce Inter-Block Pillar"]`
 
 ## Items
 - Emerald Biotic
