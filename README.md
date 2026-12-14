@@ -14,6 +14,9 @@
 - Spruce inter block pillar
   - *by DeRednax*
   - `/give @s minecraft:carved_pumpkin[minecraft:item_model="bc3:spruce_inter_block_pillar",minecraft:item_name="Spruce Inter-Block Pillar"]`
+- DeRednax Camera
+  - *by DeRednax*
+  - `/give @s minecraft:carved_pumpkin[minecraft:item_model="bc3:derednax_camera",minecraft:item_name="DeRednax Camera"]`
 
 ## Items
 - Emerald Biotic
